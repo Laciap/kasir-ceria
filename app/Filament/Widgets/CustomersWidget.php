@@ -10,7 +10,7 @@ use Filament\Widgets\ChartWidget;
 class CustomersWidget extends ChartWidget
 {
     
-    protected static ?string $heading = 'Customers Chart';
+    protected ?string $heading = 'Customers Chart';
     protected static ?int $sort = 2;
 
     protected function getData(): array

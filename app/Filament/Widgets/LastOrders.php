@@ -22,7 +22,7 @@ class LastOrders extends BaseWidget
             ->columns([
                  TextColumn::make('id')
                     ->label('Order ID'),
-                Tables\Columns\TextColumn::make('customer.name')
+                TextColumn::make('customer.name')
                     ->sortable(),
                 
 
@@ -43,7 +43,7 @@ class LastOrders extends BaseWidget
                         'cancelled' => 'danger',
                     }),
 
-                Tables\Columns\TextColumn::make('date')
+                TextColumn::make('date')
                     ->date()
                     ->sortable(),
 
